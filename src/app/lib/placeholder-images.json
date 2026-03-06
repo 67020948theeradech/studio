@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "Minimalist digital architecture",
+      "imageUrl": "https://picsum.photos/seed/stark1/1200/800",
+      "imageHint": "minimalist architecture"
+    }
+  ]
+}
